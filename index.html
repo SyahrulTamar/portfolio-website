@@ -39,7 +39,9 @@
     <section class="hero-blue text-white py-5">
         <div class="container py-5">
             <div class="text-center mx-auto" style="max-width: 720px;">
-                <h1 class="display-5 fw-bold mb-3">Hi, I'm Syahrul Arivin Tamara Putra</h1>
+                <h1 class="display-5 fw-bold mb-3">
+                    <span id="greeting">Hi</span>, I'm Syahrul Arivin Tamara Putra
+                </h1>
                 <p class="lead text-white-50 mb-4">
                     Building clean, responsive web applications and practical digital solutions—from custom
                     CMS platforms to Progressive Web Apps.
@@ -180,6 +182,20 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
         crossorigin="anonymous"></script>
+
+    <!-- Greeting JS -->
+    <script>
+        const hour = new Date().getHours();
+        const greetingEl = document.getElementById("greeting");
+
+        if (hour < 12) {
+            greetingEl.textContent = "Good morning";
+        } else if (hour < 18) {
+            greetingEl.textContent = "Good afternoon";
+        } else {
+            greetingEl.textContent = "Good evening";
+        }
+    </script>
 </body>
 
 </html>
